@@ -1,436 +1,296 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Joshua Kaufman | Software Developer</title>
-  <meta name="description" content="Joshua Kaufman is a software developer with a front-end focus, building responsive web apps with React, Next.js, TypeScript and Tailwind, from client business sites to AI-powered features.">
-  <meta property="og:title" content="Joshua Kaufman | Software Developer">
-  <meta property="og:description" content="Software developer, front-end focus: React, Next.js and TypeScript. Client websites, internship apps and AI-powered projects.">
-  <meta property="og:image" content="https://e-profile-1.vercel.app/assets/projects/skinstric.jpg">
-  <meta property="og:type" content="website">
-  <link rel="icon" type="image/png" href="./assets/favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Roboto+Condensed:wght@700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script>try{if(localStorage.getItem("theme")==="light")document.documentElement.classList.add("light")}catch(e){}</script>
-  <script src="https://kit.fontawesome.com/3b7cfb0a39.js" crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-  <script src="index.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Kaufman | Engineering Manager</title>
+<meta name="description" content="Joshua Kaufman is an Engineering Manager in Austin, TX with 15+ years in healthcare, privacy and security governance, and hands-on web and AI delivery.">
+<meta property="og:title" content="Joshua Kaufman | Engineering Manager">
+<meta property="og:description" content="Healthcare tech, security governance and hands-on software delivery.">
+<meta property="og:image" content="https://e-profile-1.vercel.app/assets/projects/skinstric.jpg">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');try{if(localStorage.getItem('theme')==='light')document.documentElement.classList.add('light')}catch(e){}</script>
 </head>
-
 <body>
-  <!-- ============ NAV ============ -->
-  <nav class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="#home" class="nav__brand" aria-label="Back to top">
-        <img src="./assets/jk-logo.png" alt="JK logo" class="nav__logo">
-        <span class="nav__name">Joshua Kaufman</span>
-      </a>
-      <div class="nav__right">
-        <ul class="nav__links" id="navLinks">
-          <li><a href="#about" class="nav__link">About</a></li>
-          <li><a href="#skills" class="nav__link">Skills</a></li>
-          <li><a href="#experience" class="nav__link">Experience</a></li>
-          <li><a href="#clients" class="nav__link">Clients</a></li>
-          <li><a href="#projects" class="nav__link">Projects</a></li>
-          <li><a href="#contact" class="nav__link nav__link--cta">Contact</a></li>
-        </ul>
-        <button class="theme-switch" id="themeSwitch" onclick="toggleTheme()" role="switch" aria-checked="false" aria-label="Switch between dark and light mode">
-          <i class="fas fa-moon theme-switch__icon theme-switch__icon--moon"></i>
-          <i class="fas fa-sun theme-switch__icon theme-switch__icon--sun"></i>
-          <span class="theme-switch__knob"></span>
-        </button>
-        <button class="nav__burger" aria-label="Open menu" aria-expanded="false" onclick="toggleMenu()">
-          <i class="fas fa-bars"></i>
-        </button>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="dock" aria-label="Main">
+  <a href="#home" aria-label="Home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></a>
+  <a href="#works" aria-label="Works"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg></a>
+  <a href="#about" aria-label="About"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></a>
+  <a href="#journey" aria-label="Journey"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="6" r="2.5"/><path d="M8.5 18H15a3 3 0 000-6H9a3 3 0 010-6h6.5"/></svg></a>
+  <a href="#contact" aria-label="Contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg></a>
+  <a class="dock__cta" href="#contact"><img src="assets/jk-logo.png" alt="" width="22" height="25">Let’s talk</a>
+</nav>
+<button class="theme" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg></button>
+
+<header class="hero" id="home">
+  <canvas class="stars" aria-hidden="true"></canvas>
+  <div class="hero__in">
+    <div class="hero__left">
+      <h1><span class="hero__hi">Hey! I’m Joshua.</span>Engineering Manager</h1>
+      <div class="hero__btns">
+        <a class="pill pill--line" href="#about">About me</a>
+        <a class="pill pill--line" href="#works">See my work →</a>
+        <a class="pill pill--line" id="resume" href="mailto:joshuakaufman3827@gmail.com?subject=Resume%20request">Request résumé</a>
       </div>
     </div>
+    <div class="hero__art"><svg class="avatar" viewBox="0 0 320 340" role="img" aria-label="Illustration of a developer at a laptop">
+ <g class="float float--1"><rect x="14" y="70" width="58" height="42" rx="10"/><path d="M34 82l-9 9 9 9M52 82l9 9-9 9"/></g>
+ <g class="float float--2"><path d="M278 52l26 10v18c0 17-12 27-26 32-14-5-26-15-26-32V62z"/><path d="M267 80l8 8 15-16"/></g>
+ <g class="float float--3"><circle cx="286" cy="196" r="22"/><circle cx="278" cy="192" r="4"/><circle cx="295" cy="186" r="4"/><circle cx="292" cy="206" r="4"/><path d="M281 191l11-4M280 195l10 9"/></g>
+ <g class="person">
+  <path class="fill" d="M62 300c4-62 38-90 98-90s94 28 98 90z"/>
+  <path d="M132 212c4 22 52 22 56 0M160 232v30"/>
+  <path class="fill" d="M142 186v28c8 12 28 12 36 0v-28"/>
+  <path class="fill" d="M108 112c0-44 22-66 52-66s52 22 52 66c0 50-24 84-52 84s-52-34-52-84z"/>
+  <path class="ink" d="M104 118c-10-56 22-90 60-88 34-4 62 24 52 90-6-20-8-34-14-44-24 14-62 16-84 6-8 8-11 20-14 36z"/>
+  <path d="M108 114c-14-6-16 26 4 30M212 114c14-6 16 26-4 30"/>
+  <g class="brows"><path d="M126 103q11-7 22-1M172 102q11-6 22 1"/></g>
+  <g class="eyes"><circle class="pupil" cx="138" cy="120" r="4.500"/><circle class="pupil" cx="182" cy="120" r="4.500"/></g>
+  <path d="M160 126v22q0 6-8 5M144 168q16 12 32 0"/>
+ </g>
+ <g class="laptop"><path class="fill" d="M92 258h136l10 62H82z"/><circle class="pulse" cx="160" cy="288" r="8"/><path d="M50 320h220"/></g>
+</svg></div>
+    <div class="hero__right">
+      <p class="hero__lead">I lead teams and build software.</p>
+      <p>15+ years in quality, privacy and security governance across healthcare and Amazon, with hands-on web and AI delivery.</p>
+      <p>Austin, TX · Clearance-eligible</p>
+      <p class="hero__social"><a href="https://github.com/joshuakaufman3827" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/joshbkaufman/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:joshuakaufman3827@gmail.com">Email</a></p>
+    </div>
+  </div>
+  <div class="horizon" aria-hidden="true"></div>
+</header>
+
+<main id="main" class="column">
+<section class="block brands" aria-label="Experience">
+  <p class="eyebrow">Led, built and shipped with</p>
+  <div class="marquee"><ul><li class="orb"><span>Amazon</span></li><li class="orb"><span>Stanford Health Care</span></li><li class="orb"><span>Alameda Alliance</span></li><li class="orb"><span>MultiCare</span></li><li class="orb"><span>Jefferson Wells</span></li><li class="orb"><span>Calico Media</span></li><li class="orb"><span>Skinstric AI</span></li><li class="orb"><span>DroneTech</span></li><li class="orb"><span>Jerry’s Handyman</span></li><li class="orb" aria-hidden=true><span>Amazon</span></li><li class="orb" aria-hidden=true><span>Stanford Health Care</span></li><li class="orb" aria-hidden=true><span>Alameda Alliance</span></li><li class="orb" aria-hidden=true><span>MultiCare</span></li><li class="orb" aria-hidden=true><span>Jefferson Wells</span></li><li class="orb" aria-hidden=true><span>Calico Media</span></li><li class="orb" aria-hidden=true><span>Skinstric AI</span></li><li class="orb" aria-hidden=true><span>DroneTech</span></li><li class="orb" aria-hidden=true><span>Jerry’s Handyman</span></li></ul></div>
+</section>
+
+<section class="block">
+  <h2 class="statement reveal">Secure, compliant software shipped with speed and operational rigor, from the governance review to the pull request.</h2>
+  <div class="bento reveal">
+    <figure class="w w--gauge">
+      <figcaption>Governance backlog</figcaption>
+      <div class="gauge"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50"/><circle class="arc" cx="60" cy="60" r="50" pathLength="100"/></svg><strong><span data-count="800">800</span>+</strong></div>
+      <p>tickets cleared in 30 days</p>
+    </figure>
+    <figure class="w w--team">
+      <figcaption>Team leadership</figcaption>
+      <div class="team" aria-hidden="true"><i style="--d:0"></i><i style="--d:1"></i><i style="--d:2"></i><i style="--d:3"></i><i style="--d:4"></i><i style="--d:5"></i><i style="--d:6"></i><i style="--d:7"></i><i style="--d:8"></i><i style="--d:9"></i><i style="--d:10"></i><i style="--d:11"></i><i style="--d:12"></i><i style="--d:13"></i><i style="--d:14"></i><i style="--d:15"></i><i style="--d:16"></i><i style="--d:17"></i><i style="--d:18"></i><i style="--d:19"></i></div>
+      <p><strong data-count="20">20</strong> people managed</p>
+    </figure>
+    <figure class="w w--globe">
+      <figcaption>Years in regulated industries</figcaption>
+      <canvas class="globe" aria-hidden="true"></canvas>
+      <p><strong><span data-count="15">15</span>+</strong> years</p>
+    </figure>
+    <figure class="w w--bars">
+      <figcaption>SQL security reviews</figcaption>
+      <p><strong><span data-count="1000">1,000</span>+</strong> completed</p>
+      <div class="bars" aria-hidden="true"><i style="--h:28%;--d:0"></i><i style="--h:40%;--d:1"></i><i style="--h:36%;--d:2"></i><i style="--h:52%;--d:3"></i><i style="--h:47%;--d:4"></i><i style="--h:63%;--d:5"></i><i style="--h:58%;--d:6"></i><i style="--h:72%;--d:7"></i><i style="--h:66%;--d:8"></i><i style="--h:84%;--d:9"></i><i style="--h:78%;--d:10"></i><i style="--h:96%;--d:11"></i></div>
+    </figure>
+    <figure class="w w--audit">
+      <figcaption>Government audits</figcaption>
+      <ul><li>Records moved to Epic EMR</li><li>Audit evidence prepared</li><li>Zero critical findings</li></ul>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="works">
+  <h2 class="title">Works.</h2>
+  <div class="toolbar">
+    <div class="chips" role="group" aria-label="Filter projects">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="client" aria-pressed="false">Client</button><button type="button" data-f="ai" aria-pressed="false">AI</button><button type="button" data-f="react" aria-pressed="false">React</button><button type="button" data-f="intern" aria-pressed="false">Internship</button>
+    </div>
+    <div class="chips" role="group" aria-label="Layout">
+      <button type="button" data-v="showcase" aria-pressed="true">Showcase</button><button type="button" data-v="list" aria-pressed="false">List</button><button type="button" data-v="grid" aria-pressed="false">Grid</button>
+    </div>
+  </div>
+  <div class="works" data-view="showcase"><article class="work reveal" data-tags="ai intern react">
+  <h3 class="work__head">Skinstric. An AI skincare intake that starts with a selfie.</h3>
+  <p class="work__tags"><span>#ai</span><span>#intern</span><span>#react</span></p>
+  <div class="work__main">
+    <a class="shot shot--skinstric tilt" href="https://skinstric-internship-iota-ten.vercel.app" target="_blank" rel="noopener" aria-label="Open skinstric live site">
+      <span class="shot__frame"><img src="assets/projects/skinstric.jpg" alt="AI Skincare Intake screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="Take a selfie, read the analysis">Take a selfie, read the analysis</span><b>↑</b></span>
+      <span class="shot__cap"><strong>AI Skincare Intake</strong><small>Internship · AI</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">Users enter their details, then upload a photo or take a live webcam selfie to get a demographic analysis from an image API.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Frontend Developer, Intern</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://skinstric-internship-iota-ten.vercel.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a><a class="pill pill--line" href="https://github.com/joshuakaufman3827/Skinstric-Internship" target="_blank" rel="noopener">View code</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h4>Figma to code</h4><p>Built to match the Figma design closely.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7z"/><path d="M11 18h2"/></svg><div><h4>Camera and upload</h4><p>Tested on mobile camera capture and photo upload.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.500"/><circle cx="19" cy="5" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M7.500 11L16.500 6M7.500 13l9 5"/></svg><div><h4>Image API</h4><p>A REST API turns the photo into a demographic analysis.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><h4>Stack</h4><p>Next.js, TypeScript and Tailwind CSS.</p></div></li></ul>
+</article><article class="work reveal" data-tags="react course">
+  <h3 class="work__head">Summarist. A full book-summary platform, from login to premium.</h3>
+  <p class="work__tags"><span>#react</span><span>#course</span></p>
+  <div class="work__main">
+    <a class="shot shot--summarist tilt" href="https://vinternship2-chi.vercel.app" target="_blank" rel="noopener" aria-label="Open summarist live site">
+      <span class="shot__frame"><img src="assets/projects/summarist.jpg" alt="Book Summary Platform screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="Show me books picked for me">Show me books picked for me</span><b>↑</b></span>
+      <span class="shot__cap"><strong>Book Summary Platform</strong><small>Course project · Full app</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">A complete product with a personalized For You feed, search, an audio player, a saved library and premium plans that unlock locked books.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Course project</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://vinternship2-chi.vercel.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a><a class="pill pill--line" href="https://github.com/joshuakaufman3827/Vinternship2" target="_blank" rel="noopener">View code</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><div><h4>Three ways in</h4><p>Email, Google and guest login.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><div><h4>For You</h4><p>A personalized feed, plus search and a saved library.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 4 16 4 16 0V6M4 12c0 4 16 4 16 0"/></svg><div><h4>Firebase</h4><p>Users and subscriptions stored in Firebase.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><h4>Stack</h4><p>Next.js, TypeScript, Tailwind, Auth and Firestore.</p></div></li></ul>
+</article><article class="work reveal" data-tags="react intern">
+  <h3 class="work__head">Ultraverse. A live-data NFT marketplace that stays calm while it loads.</h3>
+  <p class="work__tags"><span>#react</span><span>#intern</span></p>
+  <div class="work__main">
+    <a class="shot shot--ultraverse tilt" href="https://joshua-internship-seven.vercel.app" target="_blank" rel="noopener" aria-label="Open ultraverse live site">
+      <span class="shot__frame"><img src="assets/projects/ultraverse.jpg" alt="NFT Marketplace screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="Find auctions ending soon">Find auctions ending soon</span><b>↑</b></span>
+      <span class="shot__cap"><strong>NFT Marketplace</strong><small>Internship · React</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">Hot Collections and New Items carousels, Top Sellers, and explore, author and item detail pages, all fed by an API.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Front-End Developer, Intern</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://joshua-internship-seven.vercel.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a><a class="pill pill--line" href="https://github.com/joshuakaufman3827/Joshua---Internship" target="_blank" rel="noopener">View code</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.500"/><circle cx="19" cy="5" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M7.500 11L16.500 6M7.500 13l9 5"/></svg><div><h4>Live data</h4><p>Every section loads from a REST API.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><div><h4>Countdowns</h4><p>Auction timers on time-limited items.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h4>Skeleton states</h4><p>Placeholders hold the layout while data arrives.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><h4>Stack</h4><p>React and React Router.</p></div></li></ul>
+</article><article class="work reveal" data-tags="client">
+  <h3 class="work__head">DroneTech Solutions. Turning drone services into quote requests.</h3>
+  <p class="work__tags"><span>#client</span></p>
+  <div class="work__main">
+    <a class="shot shot--dronetech tilt" href="https://drone-tech-1.vercel.app" target="_blank" rel="noopener" aria-label="Open dronetech live site">
+      <span class="shot__frame"><img src="assets/projects/dronetech.jpg" alt="Drone Services Website screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="Quote a precision spraying job">Quote a precision spraying job</span><b>↑</b></span>
+      <span class="shot__cap"><strong>Drone Services Website</strong><small>Client work · Live</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">A business website for a Southeast Texas drone company: precision spraying, aquatic management, solar diagnostics and wildlife surveys.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Freelance Web Developer</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://drone-tech-1.vercel.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a><a class="pill pill--line" href="https://github.com/joshuakaufman3827/Drone-Tech-Soloutions" target="_blank" rel="noopener">View code</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><div><h4>Client reviewed</h4><p>Taken from first draft through owner review to launch.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg><div><h4>Quote requests</h4><p>Built to turn visitors into enquiries.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><div><h4>Light and dark</h4><p>Visitors can switch the theme.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v18H7z"/><path d="M11 18h2"/></svg><div><h4>Responsive</h4><p>Deployed on Vercel, laid out for every screen.</p></div></li></ul>
+</article><article class="work reveal" data-tags="client">
+  <h3 class="work__head">Jerry's Handyman Services. A local business, easy to hire.</h3>
+  <p class="work__tags"><span>#client</span></p>
+  <div class="work__main">
+    <a class="shot shot--handyman tilt" href="https://stellar-pie-91c64b.netlify.app" target="_blank" rel="noopener" aria-label="Open handyman live site">
+      <span class="shot__frame"><img src="assets/projects/handyman.jpg" alt="Handyman Services Website screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="What does a fence repair cost?">What does a fence repair cost?</span><b>↑</b></span>
+      <span class="shot__cap"><strong>Handyman Services Website</strong><small>Client work · Live</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">Services, pricing, testimonials, a gallery of recent work and a quote call-to-action, so homeowners can see what he offers and get in touch.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Freelance Web Developer</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://stellar-pie-91c64b.netlify.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><div><h4>Services and pricing</h4><p>What he does and what it costs, up front.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h4>Gallery</h4><p>Recent work and testimonials.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg><div><h4>Call to action</h4><p>A clear path to request a quote.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><h4>Stack</h4><p>HTML, CSS and JavaScript on Netlify.</p></div></li></ul>
+</article><article class="work reveal" data-tags="api">
+  <h3 class="work__head">Movie Rentals. Real film data you can actually filter.</h3>
+  <p class="work__tags"><span>#api</span></p>
+  <div class="work__main">
+    <a class="shot shot--movies tilt" href="https://buiild-like-a-pro.vercel.app" target="_blank" rel="noopener" aria-label="Open movies live site">
+      <span class="shot__frame"><img src="assets/projects/movies.jpg" alt="Movie Catalog screenshot" width="800" height="500" loading="lazy"></span>
+      <span class="prompt" aria-hidden="true"><span class="typed" data-text="Top rated films under my budget">Top rated films under my budget</span><b>↑</b></span>
+      <span class="shot__cap"><strong>Movie Catalog</strong><small>Personal project · API</small></span>
+    </a>
+    <div class="panel">
+      <p class="panel__desc">A movie rental catalog with real film data and rental prices.</p>
+      <div class="panel__foot">
+        <p class="panel__role">Role: Personal project</p>
+        <div class="panel__btns"><a class="pill pill--solid" href="https://buiild-like-a-pro.vercel.app" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Live site</a></div>
+      </div>
+    </div>
+  </div>
+  <ul class="tiles"><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><div><h4>Search</h4><p>Find a title quickly.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.500"/><circle cx="19" cy="5" r="2.500"/><circle cx="19" cy="19" r="2.500"/><path d="M7.500 11L16.500 6M7.500 13l9 5"/></svg><div><h4>Six sorts</h4><p>Six ways to order the catalog.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><div><h4>IMDb filter</h4><p>Narrow the list by rating.</p></div></li><li class="tile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><div><h4>Stack</h4><p>JavaScript and a REST API.</p></div></li></ul>
+</article></div>
+</section>
+
+<section class="block" id="ask">
+  <h2 class="title">Ask me anything…</h2>
+  <div class="ask reveal">
+    <div class="ask__chips">
+      <button type="button" data-q="lead">How have you led teams?</button>
+      <button type="button" data-q="security">What’s your security background?</button>
+      <button type="button" data-q="code">Do you still write code?</button>
+      <button type="button" data-q="role">What role are you after?</button>
+    </div>
+    <div class="ask__log" aria-live="polite"><p class="ask__a">Pick a question and I’ll answer.</p></div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <p class="eyebrow">About me</p>
+  <h2 class="statement">I lead through governance and still ship code with React, Next.js and TypeScript.</h2>
+  <p class="body">I’ve led quality, privacy and security programs across regulated healthcare organizations and Amazon, managing cross-functional teams of 20+ specialists. I then moved into hands-on web and AI application development, building live client sites and shipping production code through pull-request workflows.</p>
+  <ul class="traits">
+    <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><h3>People first</h3><p>Cross-functional teams of specialists, aligned and delivering.</p></li>
+    <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><h3>Security minded</h3><p>Privacy, governance and audit readiness from the start.</p></li>
+    <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg><h3>Hands-on</h3><p>Responsive front ends, with Node, Express and Firebase behind them.</p></li>
+    <li class="reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><h3>AI-powered</h3><p>AI APIs as features; Copilot and Claude as tools.</p></li>
+  </ul>
+</section>
+
+<section class="block" id="journey">
+  <h2 class="title">Journey</h2>
+  <ul class="journey"><li class="reveal"><details open><summary><b>Front-End Developer, Work Experience</b><span>Calico Media</span><em>Dec 2026 – Now</em></summary><p>Real tickets on the company marketing site through a Git fork and pull-request workflow, including fixing the homepage layout on phones.</p></details></li><li class="reveal"><details><summary><b>Freelance Web Developer</b><span>DroneTech Solutions · Jerry’s Handyman</span><em>2026</em></summary><p>Designed, built and deployed business websites, from first draft through client review to launch.</p></details></li><li class="reveal"><details><summary><b>Frontend Developer, Intern</b><span>Skinstric AI</span><em>2026</em></summary><p>Built an AI skincare intake app to a Figma design in phased sprints with mentor review.</p></details></li><li class="reveal"><details><summary><b>Engineering to Privacy · 4 roles</b><span>Amazon</span><em>From Jun 2020</em></summary><p>Progressed across four internal roles. 1,000+ data-driven SQL security reviews and an 800+ ticket governance backlog cleared in 30 days.</p></details></li><li class="reveal"><details><summary><b>Consulting</b><span>Jefferson Wells</span><em></em></summary><p>Earlier consulting experience.</p></details></li><li class="reveal"><details><summary><b>Quality, Privacy and Security Leadership</b><span>Stanford Health Care · Alameda Alliance · MultiCare</span><em>2012 – 2018</em></summary><p>Led a team of 20, moved clinical operations from paper to Epic EMR and prepared for government audits with zero critical findings.</p></details></li></ul>
+  <div class="edu reveal"><h3>Education</h3><p>Simplified.org, Software Engineering Certificate · University of Phoenix · The New School · Hunter College</p></div>
+</section>
+
+<section class="block" id="stack">
+  <h2 class="title">My Stack</h2>
+  <ul class="stack reveal"><li title="HTML5"><img src="assets/icons/html5.svg" alt="" width="30" height="30" loading="lazy"><span>HTML5</span></li><li title="CSS3"><img src="assets/icons/css3.svg" alt="" width="30" height="30" loading="lazy"><span>CSS3</span></li><li title="JavaScript"><img src="assets/icons/javascript.svg" alt="" width="30" height="30" loading="lazy"><span>JavaScript</span></li><li title="TypeScript"><img src="assets/icons/typescript.svg" alt="" width="30" height="30" loading="lazy"><span>TypeScript</span></li><li title="React"><img src="assets/icons/react.svg" alt="" width="30" height="30" loading="lazy"><span>React</span></li><li title="Next.js"><img src="assets/icons/nextjs.svg" alt="" width="30" height="30" loading="lazy" class=mono><span>Next.js</span></li><li title="Redux"><img src="assets/icons/redux.svg" alt="" width="30" height="30" loading="lazy"><span>Redux</span></li><li title="Tailwind"><img src="assets/icons/tailwindcss.svg" alt="" width="30" height="30" loading="lazy"><span>Tailwind</span></li><li title="Vue.js"><img src="assets/icons/vuejs.svg" alt="" width="30" height="30" loading="lazy"><span>Vue.js</span></li><li title="Node.js"><img src="assets/icons/nodejs.svg" alt="" width="30" height="30" loading="lazy"><span>Node.js</span></li><li title="Express"><img src="assets/icons/express.svg" alt="" width="30" height="30" loading="lazy" class=mono><span>Express</span></li><li title="Firebase"><img src="assets/icons/firebase.svg" alt="" width="30" height="30" loading="lazy"><span>Firebase</span></li><li title="Postman"><img src="assets/icons/postman.svg" alt="" width="30" height="30" loading="lazy"><span>Postman</span></li><li title="VS Code"><img src="assets/icons/vscode.svg" alt="" width="30" height="30" loading="lazy"><span>VS Code</span></li><li title="Git"><img src="assets/icons/git.svg" alt="" width="30" height="30" loading="lazy"><span>Git</span></li><li title="GitHub"><img src="assets/icons/github.svg" alt="" width="30" height="30" loading="lazy" class=mono><span>GitHub</span></li><li title="npm"><img src="assets/icons/npm.svg" alt="" width="30" height="30" loading="lazy"><span>npm</span></li><li title="Vite"><img src="assets/icons/vitejs.svg" alt="" width="30" height="30" loading="lazy"><span>Vite</span></li><li title="Figma"><img src="assets/icons/figma.svg" alt="" width="30" height="30" loading="lazy"><span>Figma</span></li><li title="Vercel"><img src="assets/icons/vercel.svg" alt="" width="30" height="30" loading="lazy" class=mono><span>Vercel</span></li><li title="Netlify"><img src="assets/icons/netlify.svg" alt="" width="30" height="30" loading="lazy"><span>Netlify</span></li></ul>
+  <p class="body">Also: REST APIs · Gemini API · GitHub Copilot · Claude · OpenAI Codex</p>
+  <canvas class="graph" role="img" aria-label="Animated map connecting leadership, security and engineering skills"></canvas>
+  <p class="hint">Drag the dots.</p>
+  <p class="hand reveal">Ship it fast.<br>Ship it safe.<span>— Joshua</span></p>
+  <div class="map"><canvas aria-label="Dotted world map with a marker on Austin, Texas" role="img"></canvas><p>Based in Austin, TX · open to Austin, Atlanta and remote</p></div>
+</section>
+
+<section class="block" id="contact">
+  <h2 class="title">Let’s have a chat!</h2>
+  <div class="contact">
+    <div>
+      <p class="body">I’m looking for Engineering Manager, Technical Program Manager and Security Governance Manager roles. Send a message and I’ll get back to you.</p>
+      <p class="mailrow"><a href="mailto:joshuakaufman3827@gmail.com">joshuakaufman3827@gmail.com</a><button type="button" class="pill pill--line" id="copy">Copy email</button></p>
+    </div>
+    <form id="form">
+      <label>Name<input name="user_name" required autocomplete="name"></label>
+      <label>Email<input name="user_email" type="email" required autocomplete="email"></label>
+      <label>Message<textarea name="message" rows="4" required></textarea></label>
+      <button class="pill pill--solid" type="submit"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>Send it my way</button>
+      <p class="form__status" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <nav aria-label="Footer">
+    <div><h3>Menu</h3><a href="#home">Home</a><a href="#works">Works</a><a href="#about">About me</a><a href="#stack">Stack</a></div>
+    <div><h3>Contact</h3><a href="mailto:joshuakaufman3827@gmail.com">Email</a><a href="https://www.linkedin.com/in/joshbkaufman/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/joshuakaufman3827" target="_blank" rel="noopener">GitHub</a></div>
   </nav>
+  <p>© <span id="year">2026</span> Joshua Kaufman</p>
+  <div class="giant" aria-hidden="true">joshua</div>
+</footer>
 
-  <!-- ============ HERO ============ -->
-  <header class="hero" id="home" onmousemove="moveBackground(event)">
-    <div class="hero__grid" aria-hidden="true"></div>
-    <div class="glow glow--1" aria-hidden="true"></div>
-    <div class="glow glow--2" aria-hidden="true"></div>
-    <img src="./assets/circle.svg" class="shape shape--1" alt="" aria-hidden="true">
-    <img src="./assets/squiggly.svg" class="shape shape--2" alt="" aria-hidden="true">
-    <img src="./assets/triangle.svg" class="shape shape--3" alt="" aria-hidden="true">
-    <img src="./assets/semi circle.svg" class="shape shape--4" alt="" aria-hidden="true">
-
-    <div class="container hero__inner">
-      <div class="hero__copy">
-        <p class="hero__eyebrow">Software Developer <span class="hero__sep">|</span> Front-End Focus</p>
-        <h1 class="hero__title">Hey! I'm<br><span class="hero__name">Joshua.</span></h1>
-        <p class="hero__para">
-          I build fast, responsive web apps with <b>React, Next.js and TypeScript</b>,
-          and wire up the back end when a project needs it. My work ranges from live
-          business websites for clients to AI-powered features.
-        </p>
-        <div class="hero__actions">
-          <a href="#projects" class="btn btn--primary">See my work <i class="fas fa-arrow-right"></i></a>
-          <a href="#contact" class="btn btn--ghost">Let's talk</a>
-        </div>
-        <div class="hero__social">
-          <a href="https://github.com/joshuakaufman3827" target="_blank" rel="noopener" class="social" aria-label="GitHub"><i class="fab fa-github"></i></a>
-          <a href="https://www.linkedin.com/in/joshbkaufman/" target="_blank" rel="noopener" class="social" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="mailto:joshuakaufman3827@gmail.com" class="social" aria-label="Email"><i class="fas fa-envelope"></i></a>
-          <!-- Resume: when your PDF is ready, put it in /assets and uncomment this line
-          <a href="./assets/Joshua-Kaufman-Resume.pdf" target="_blank" class="social" aria-label="Resume"><i class="fas fa-file-pdf"></i></a> -->
-        </div>
-      </div>
-
-      <div class="code-card" aria-label="A short code snippet describing Joshua">
-        <div class="code-card__bar">
-          <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
-          <span class="code-card__file">joshua.js</span>
-        </div>
-<pre class="code-card__body"><code><span class="t-k">const</span> <span class="t-v">joshua</span> = {
-  <span class="t-p">role</span>: <span class="t-s">"Software Developer"</span>,
-  <span class="t-p">focus</span>: <span class="t-s">"Front-End"</span>,
-  <span class="t-p">stack</span>: [<span class="t-s">"React"</span>, <span class="t-s">"Next.js"</span>,
-          <span class="t-s">"TypeScript"</span>, <span class="t-s">"Tailwind"</span>],
-  <span class="t-p">alsoBuilds</span>: [<span class="t-s">"Node"</span>, <span class="t-s">"Express"</span>, <span class="t-s">"Firebase"</span>],
-  <span class="t-p">shipped</span>: {
-    <span class="t-p">clientSites</span>: <span class="t-n">2</span>,
-    <span class="t-p">internshipApps</span>: <span class="t-n">2</span>,
-  },
-  <span class="t-p">openToWork</span>: <span class="t-n">true</span>,
-};<span class="cursor"></span></code></pre>
-      </div>
-    </div>
-
-    <a href="#about" class="scroll" aria-label="Scroll down"><span class="scroll__icon"></span></a>
-  </header>
-
-  <main>
-    <!-- ============ ABOUT ============ -->
-    <section id="about" class="section">
-      <div class="container about">
-        <div class="about__text">
-          <h2 class="section__title">A little <span class="orange">about me</span></h2>
-          <p>
-            I build websites and web apps that look sharp and work smoothly on every screen.
-            I learned by shipping real projects. I completed a front-end virtual internship
-            where I built two full applications in sprint-style phases with mentor review.
-            I've designed and launched websites for local businesses, and I'm now working
-            through real tickets on a company's marketing site.
-          </p>
-          <p>
-            Lately I've been working with AI in two ways: as a <b>feature</b>, with apps that call
-            Google's Gemini and image-analysis APIs, and as a <b>tool</b>, using GitHub Copilot and
-            Claude to move faster without cutting corners. I'm front-end first, but I'm comfortable building
-            the back end a project needs, from Node and Express servers to Firebase auth and databases. I care about clean, readable code,
-            pixel-accurate design and the small details that make a site feel good to use.
-          </p>
-        </div>
-        <ul class="about__cards">
-          <li class="about__card">
-            <i class="fas fa-mobile-alt"></i>
-            <h3>Responsive first</h3>
-            <p>Layouts that hold up from phones to wide screens.</p>
-          </li>
-          <li class="about__card">
-            <i class="fas fa-pencil-ruler"></i>
-            <h3>Design to code</h3>
-            <p>Turning Figma designs into accurate, working UI.</p>
-          </li>
-          <li class="about__card">
-            <i class="fas fa-handshake"></i>
-            <h3>Client-ready</h3>
-            <p>From first draft through client review to launch.</p>
-          </li>
-          <li class="about__card">
-            <i class="fas fa-robot"></i>
-            <h3>AI-powered</h3>
-            <p>Building with AI APIs and AI-assisted workflows.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ SKILLS / TECH STACK ============ -->
-    <section id="skills" class="section section--alt">
-      <div class="container">
-        <h2 class="section__title">My <span class="orange">tech stack</span></h2>
-        <p class="section__sub">The languages, frameworks and tools I use to build and ship.</p>
-
-        <div class="skills">
-          <div class="skill-group">
-            <h3 class="skill-group__title">Languages</h3>
-            <ul class="skill-list">
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="">HTML5</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="">CSS3</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="">JavaScript</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="">TypeScript</li>
-            </ul>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">Frameworks &amp; Libraries</h3>
-            <ul class="skill-list">
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="">React</li>
-              <li class="skill"><img class="icon--mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="">Next.js</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="">Redux</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="">Vue.js</li>
-            </ul>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">Backend &amp; Data</h3>
-            <ul class="skill-list">
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="">Node.js</li>
-              <li class="skill"><img class="icon--mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="">Express</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="">Firebase</li>
-              <li class="skill"><i class="fas fa-plug skill__fa"></i>REST APIs</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" alt="">Postman</li>
-            </ul>
-          </div>
-
-          <div class="skill-group skill-group--wide">
-            <h3 class="skill-group__title">Tools &amp; Workflow</h3>
-            <ul class="skill-list">
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="">VS Code</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="">Git</li>
-              <li class="skill"><img class="icon--mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="">GitHub</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" alt="">npm</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" alt="">Vite</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="">Figma</li>
-              <li class="skill"><img class="icon--mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vercel/vercel-original.svg" alt="">Vercel</li>
-              <li class="skill"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/netlify/netlify-original.svg" alt="">Netlify</li>
-            </ul>
-          </div>
-
-          <div class="skill-group">
-            <h3 class="skill-group__title">AI</h3>
-            <ul class="skill-list">
-              <li class="skill"><i class="fas fa-star skill__fa skill__fa--gemini"></i>Gemini API</li>
-              <li class="skill"><i class="fab fa-github-alt skill__fa"></i>GitHub Copilot</li>
-              <li class="skill"><i class="fas fa-asterisk skill__fa skill__fa--claude"></i>Claude</li>
-              <li class="skill"><i class="fas fa-terminal skill__fa"></i>OpenAI Codex</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ EXPERIENCE ============ -->
-    <section id="experience" class="section">
-      <div class="container">
-        <h2 class="section__title">Where I've <span class="orange">worked</span></h2>
-        <p class="section__sub">Real projects, real feedback and real users.</p>
-
-        <ol class="timeline">
-          <li class="timeline__item">
-            <span class="timeline__dot"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Front-End Developer, Work Experience</h3>
-                <span class="timeline__tag timeline__tag--now">Current</span>
-              </div>
-              <p class="timeline__org">Calico Media</p>
-              <p>Working through real tickets on the company's marketing website using a Git fork and pull-request workflow, including fixing the homepage layout so it works properly on phones.</p>
-            </div>
-          </li>
-          <li class="timeline__item">
-            <span class="timeline__dot"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Freelance Web Developer</h3>
-                <span class="timeline__tag">Client work</span>
-              </div>
-              <p class="timeline__org">DroneTech Solutions · Jerry's Handyman Services</p>
-              <p>Designed, built and deployed business websites for local companies, taking each one from first draft through client review to a live site that helps customers find services and ask for quotes.</p>
-            </div>
-          </li>
-          <li class="timeline__item">
-            <span class="timeline__dot"></span>
-            <div class="timeline__card">
-              <div class="timeline__head">
-                <h3>Front-End Developer Intern</h3>
-                <span class="timeline__tag">Virtual internship</span>
-              </div>
-              <p class="timeline__org">Frontend Simplified</p>
-              <p>Built two production-style apps in phased sprints with mentor review: <b>Skinstric</b>, an AI skincare intake app built to match a Figma design, and <b>Ultraverse</b>, an NFT marketplace powered by live API data. Each step was pushed to GitHub and deployed to Vercel.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- ============ CLIENT WORK ============ -->
-    <section id="clients" class="section section--alt">
-      <div class="container">
-        <h2 class="section__title">Client <span class="orange">work</span></h2>
-        <p class="section__sub">Real websites for real businesses, built, reviewed by the owner and launched.</p>
-
-        <ul class="clients">
-        <li class="client">
-          <a href="https://drone-tech-1.vercel.app" target="_blank" rel="noopener" class="project__img-wrap client__img-wrap">
-            <img src="./assets/projects/dronetech.jpg" alt="DroneTech Solutions home page" class="project__img" loading="lazy">
-          </a>
-          <div class="client__body">
-            <span class="project__kicker"><span class="live-dot"></span>Live client website</span>
-            <h3 class="client__title">DroneTech Solutions</h3>
-            <p class="project__desc">A business website for a Southeast Texas drone services company covering precision spraying, aquatic management, solar diagnostics and wildlife surveys. It's built to show off their services and turn visitors into quote requests, with a light/dark mode toggle.</p>
-            <ul class="tags"><li>Responsive</li><li>Light/Dark mode</li><li>Quote requests</li><li>Vercel</li></ul>
-            <div class="project__links">
-              <a href="https://drone-tech-1.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Visit site</a>
-              <a href="https://github.com/joshuakaufman3827/Drone-Tech-Soloutions" target="_blank" rel="noopener" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </li>
-        <li class="client">
-          <a href="https://stellar-pie-91c64b.netlify.app" target="_blank" rel="noopener" class="project__img-wrap client__img-wrap">
-            <img src="./assets/projects/handyman.jpg" alt="Jerry's Handyman Services home page" class="project__img" loading="lazy">
-          </a>
-          <div class="client__body">
-            <span class="project__kicker"><span class="live-dot"></span>Live client website</span>
-            <h3 class="client__title">Jerry's Handyman Services</h3>
-            <p class="project__desc">A business website for a local handyman with services, pricing, testimonials, a gallery of recent work and a quote call-to-action, so homeowners can quickly see what he offers and get in touch.</p>
-            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Netlify</li></ul>
-            <div class="project__links">
-              <a href="https://stellar-pie-91c64b.netlify.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Visit site</a>
-            </div>
-          </div>
-        </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ PROJECTS ============ -->
-    <section id="projects" class="section">
-      <div class="container">
-        <h2 class="section__title">Featured <span class="orange">projects</span></h2>
-        <p class="section__sub">Click a project to see it live, or dig into the code.</p>
-
-        <ul class="projects">
-          <!-- Skinstric -->
-          <li class="project">
-            <a href="https://skinstric-internship-iota-ten.vercel.app" target="_blank" rel="noopener" class="project__img-wrap">
-              <img src="./assets/projects/skinstric.jpg" alt="Skinstric home page" class="project__img" loading="lazy">
-            </a>
-            <div class="project__body">
-              <span class="project__kicker">Internship · AI</span>
-              <h3 class="project__title">Skinstric</h3>
-              <p class="project__desc">An AI skincare intake app. Users enter their details, then upload a photo or take a live selfie with their webcam to get a demographic analysis from an image API. Built to match a Figma design closely and tested on mobile camera and photo upload.</p>
-              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>REST API</li><li>Webcam</li></ul>
-              <div class="project__links">
-                <a href="https://skinstric-internship-iota-ten.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live site</a>
-                <a href="https://github.com/joshuakaufman3827/Skinstric-Internship" target="_blank" rel="noopener" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
-              </div>
-            </div>
-          </li>
-          <!-- Ultraverse -->
-          <li class="project">
-            <a href="https://joshua-internship-seven.vercel.app" target="_blank" rel="noopener" class="project__img-wrap">
-              <img src="./assets/projects/ultraverse.jpg" alt="Ultraverse NFT marketplace home page" class="project__img" loading="lazy">
-            </a>
-            <div class="project__body">
-              <span class="project__kicker">Internship · React</span>
-              <h3 class="project__title">Ultraverse NFT Marketplace</h3>
-              <p class="project__desc">An NFT marketplace that loads live data from an API: sliding Hot Collections and New Items carousels, auction countdown timers, Top Sellers, and explore, author and item detail pages, with skeleton loading states while data comes in.</p>
-              <ul class="tags"><li>React</li><li>React Router</li><li>REST API</li><li>Carousels</li><li>Skeleton loaders</li></ul>
-              <div class="project__links">
-                <a href="https://joshua-internship-seven.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live site</a>
-                <a href="https://github.com/joshuakaufman3827/Joshua---Internship" target="_blank" rel="noopener" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
-              </div>
-            </div>
-          </li>
-          <!-- Summarist -->
-          <li class="project">
-            <a href="https://vinternship2-chi.vercel.app" target="_blank" rel="noopener" class="project__img-wrap">
-              <img src="./assets/projects/summarist.jpg" alt="Summarist home page" class="project__img" loading="lazy">
-            </a>
-            <div class="project__body">
-              <span class="project__kicker">Course project · Full app</span>
-              <h3 class="project__title">Summarist</h3>
-              <p class="project__desc">A full book-summary platform with email, Google and guest login, a personalized "For You" feed, search, an audio player, a saved library and premium plans that unlock locked books. Users and subscriptions are stored in Firebase.</p>
-              <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Tailwind</li><li>Firebase Auth</li><li>Firestore</li></ul>
-              <div class="project__links">
-                <a href="https://vinternship2-chi.vercel.app" target="_blank" rel="noopener" class="btn btn--sm btn--primary"><i class="fas fa-external-link-alt"></i> Live site</a>
-                <a href="https://github.com/joshuakaufman3827/Vinternship2" target="_blank" rel="noopener" class="btn btn--sm btn--ghost"><i class="fab fa-github"></i> Code</a>
-              </div>
-            </div>
-          </li>
-        </ul>
-
-        <h3 class="more__title">More projects</h3>
-        <ul class="more">
-          <li class="more__card">
-            <a href="https://buiild-like-a-pro.vercel.app" target="_blank" rel="noopener" class="more__thumb"><img src="./assets/projects/movies.jpg" alt="Movie Rentals catalog page" loading="lazy"></a>
-            <div class="more__body">
-              <span class="project__kicker">Personal project · API</span>
-              <h4>Movie Rentals</h4>
-              <p>A movie rental catalog with real film data: search, six sort options, an IMDb rating filter and rental prices.</p>
-              <ul class="tags tags--sm"><li>JavaScript</li><li>REST API</li><li>Search &amp; filter</li></ul>
-              <div class="more__links"><a href="https://buiild-like-a-pro.vercel.app" target="_blank" rel="noopener" class="more__link"><i class="fas fa-external-link-alt"></i> Live site</a></div>
-            </div>
-          </li>
-          <li class="more__card">
-            <div class="more__thumb more__thumb--placeholder"><i class="fas fa-book-open"></i></div>
-            <div class="more__body">
-              <span class="project__kicker">Course project · React</span>
-              <h4>Library App</h4>
-              <p>A React online bookstore with featured and discounted books, a catalog, book detail pages with ratings and prices, and a shopping cart.</p>
-              <ul class="tags tags--sm"><li>React</li><li>React Router v6</li><li>Cart state</li></ul>
-              <div class="more__links"><span class="more__link more__link--muted">Live demo coming soon</span></div>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ CONTACT ============ -->
-    <section id="contact" class="section contact">
-      <div class="container contact__inner">
-        <div class="contact__intro">
-          <h2 class="section__title">Let's have a <span class="orange">chat!</span></h2>
-          <p>
-            I'm looking for my next developer role and I'm always open to new projects and ideas.
-            Send me a message and I'll get back to you as soon as I can.
-          </p>
-          <ul class="contact__list">
-            <li><i class="fas fa-envelope"></i><a href="mailto:joshuakaufman3827@gmail.com">joshuakaufman3827@gmail.com</a></li>
-            <li><i class="fab fa-linkedin-in"></i><a href="https://www.linkedin.com/in/joshbkaufman/" target="_blank" rel="noopener">linkedin.com/in/joshbkaufman</a></li>
-            <li><i class="fab fa-github"></i><a href="https://github.com/joshuakaufman3827" target="_blank" rel="noopener">github.com/joshuakaufman3827</a></li>
-          </ul>
-        </div>
-
-        <form id="contact__form" class="form" onsubmit="contact(event)">
-          <div class="form__item">
-            <label for="user_name">Name</label>
-            <input id="user_name" name="user_name" type="text" required>
-          </div>
-          <div class="form__item">
-            <label for="user_email">Email</label>
-            <input id="user_email" name="user_email" type="email" required>
-          </div>
-          <div class="form__item">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" required></textarea>
-          </div>
-          <button type="submit" class="btn btn--primary form__submit">Send it my way! <i class="fas fa-paper-plane"></i></button>
-          <div class="form__overlay form__overlay--loading"><i class="fas fa-spinner fa-spin"></i></div>
-          <div class="form__overlay form__overlay--success">Thanks for reaching out! I'll get back to you as soon as I can.</div>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <!-- ============ FOOTER ============ -->
-  <footer class="footer">
-    <div class="container footer__inner">
-      <a href="#home" class="footer__brand"><img src="./assets/jk-logo.png" alt="JK logo" class="footer__logo"></a>
-      <ul class="footer__links">
-        <li><a href="https://github.com/joshuakaufman3827" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/joshbkaufman/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-      <p class="footer__copy">© <span id="year">2026</span> Joshua Kaufman. All rights reserved.</p>
-    </div>
-  </footer>
+<script>window.WORLD=["000000000000000000000001100101111110000000011111111111111100000000000000000000000000000110000000000111111111100000000001101100000000000", "000000000000000000111111100111011110100000000111111111110000000000000000000000000000001000001100011111111111111111110001111000000000000", "000111111110000110000111111011000110111100000111111111111000000000000000011111000000000000001111111111111111111111111111111111100001110", "000111111111111111111111111111111110101110000111111110000000000000000001111111111100111111111111111111111111111111111111111111111111111", "001011111111111111111111111111110100111110000011110000000111000000000011110111101111111111111111111111111111111111111111111111111111111", "001111111111111111111111111111000000110000000001110000000000000000001111101111111111111111111111111111111111111111111111111111111111100", "000011100000111111111111111110000000111000000000000000000000000000001111100111111111111111111111111111111111111111111111111010001000000", "000000000000000111111111111111110000111111000000000000000000000010000101001111111111111111111111111111111111111111111110000000111000000", "000000000000000011111111111111111101111111110000000000000000001101000110111111111111111111111111111111111111111111111111000000110000000", "000000000000000001111111111111111111111111111000000000000000000011011111111111111111111111111111111111111111111111111111100000100000000", "000000000000000001011111111111111111111110011000000000000000000001111111111111111111111111111111111111111111111111111111110000000000000", "000000000000000000111111111111111111111111100000000000000000000001111111111111100111101111111111111111111111111111111110100000000000000", "000000000000000000111111111111111111111010000000000000000000000001111010111110000111001111111111111111111111111111111100110000000000000", "000000000000000000111111111111111111110000000000000000000000000111100001011110110011100111111111111111111111111111110000000000000000000", "000000000000000000111111111111111111000000000000000000000000001111000000001011111111100111111111111111111111111000100000000000000000000", "000000000000000000011111111111111111100000000000000000000000000000111100000000001111111111111111111111111111111100010011000000000000000", "000000000000000000000111111111111110000000000000000000000000000111111100000000011111111111111111111111111111111100001100000000000000000", "000000000000000000000111111111111110000000000000000000000000001111111111101111111111111111111111111111111111111110000000000000000000000", "000000000000000000000001111110000010000000000000000000000000011111111111111111111111101111111111111111111111111110000000000000000000000", "000000000000000000000000111100000000000000000000000000000000111111111111111111101111110111111111111111111111111100000000000000000000000", "000000000000000000000000011100000010000000000000000000000000111111111111111111110111111110001111111111111111111010000000000000000000000", "000000000000000000000000011110010000100000000000000000000000111111111111111111110111111100000011111000111110000000000000000000000000000", "000000000000000000000000000111110000000000000000000000000000111111111111111111111011111000000011110000111110000010000000000000000000000", "000000000000000000000000000000111100000000000000000000000001111111111111111111111011110000000011100000011111000010000000000000000000000", "000000000000000000000000000000001100000000000000000000000001111111111111111111111100000000000001100000000111000010000000000000000000000", "000000000000000000000000000000000100010111000000000000000000111111111111111111111111100000000001000000000010000000000000000000000000000", "000000000000000000000000000000000000111111100000000000000000011111111111111111111111100000000000000000001000000000100000000000000000000", "000000000000000000000000000000000000111111111100000000000000001000001111111111111111000000000000000000010100001000000000000000000000000", "000000000000000000000000000000000000111111111100000000000000000000000011111111111110000000000000000000001100011000000000000000000000000", "000000000000000000000000000000000001111111111110000000000000000000000111111111111100000000000000000000001100111000000000000000000000000", "000000000000000000000000000000000001111111111111111000000000000000000011111111111000000000000000000000000110111010010111100000000000000", "000000000000000000000000000000000001111111111111111100000000000000000001111111111000000000000000000000000010000000000001110101000000000", "000000000000000000000000000000000001111111111111111100000000000000000001111111111000000000000000000000000000010000000000101000000000000", "000000000000000000000000000000000000111111111111111100000000000000000001111111111000000000000000000000000000000000000000000000000000000", "000000000000000000000000000000000000011111111111111000000000000000000001111111111000000000000000000000000000000000001100100000000000000", "000000000000000000000000000000000000011111111111111000000000000000000011111111111001100000000000000000000000000000111110110000000000000", "000000000000000000000000000000000000000111111111111000000000000000000001111111110001100000000000000000000000000001111111110000000000000", "000000000000000000000000000000000000000111111111110000000000000000000001111111100001000000000000000000000000001111111111111000000100000", "000000000000000000000000000000000000000111111111000000000000000000000001111111110001000000000000000000000000001111111111111100000000000", "000000000000000000000000000000000000000111111110000000000000000000000000111111100000000000000000000000000000001111111111111110000000000", "000000000000000000000000000000000000001111111110000000000000000000000000111111000000000000000000000000000000001111111111111110000000000", "000000000000000000000000000000000000001111111100000000000000000000000000011110000000000000000000000000000000001111111111111110000000000", "000000000000000000000000000000000000001111101000000000000000000000000000010000000000000000000000000000000000001100000001111100000000000", "000000000000000000000000000000000000001111110000000000000000000000000000000000000000000000000000000000000000000000000000111100000000010", "000000000000000000000000000000000000001111000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000010", "000000000000000000000000000000000000011110000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000100", "000000000000000000000000000000000000011110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011000", "000000000000000000000000000000000000011110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "000000000000000000000000000000000000011100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000", "000000000000000000000000000000000000011000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"];</script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
