@@ -44,13 +44,19 @@ $$('.typed').forEach(el => typer.observe(el));
 
 /* filters and layout */
 function press(btn) { $$('button', btn.parentElement).forEach(b => b.setAttribute('aria-pressed', b === btn)); }
-$$('[data-f]').forEach(b => b.addEventListener('click', () => {
-  press(b);
-  $$('.work').forEach(w => {
-    w.hidden = b.dataset.f !== 'all' && !w.dataset.tags.split(' ').includes(b.dataset.f);
-    w.classList.add('in');
+const matches = (w, f) => f === 'all' || w.dataset.tags.split(' ').includes(f);
+$$('[data-f]').forEach(b => {
+  const f = b.dataset.f;
+  b.append(` ${$$('.work').filter(w => matches(w, f)).length}`); /* count on the button, e.g. "React 3" */
+  b.addEventListener('click', () => {
+    press(b);
+    $$('.work').forEach(w => {
+      w.hidden = !matches(w, f);
+      w.style.order = b.dataset.lead && w.querySelector('.shot--' + b.dataset.lead) ? -1 : 0; /* lead project goes first */
+      w.classList.add('in');
+    });
   });
-}));
+});
 $$('[data-v]').forEach(b => b.addEventListener('click', () => {
   press(b);
   $('.works').dataset.view = b.dataset.v;
