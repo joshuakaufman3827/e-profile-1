@@ -217,7 +217,7 @@ $('#form').addEventListener('submit', async e => {
   const form = e.target, status = $('.form__status'), btn = $('button', form);
   btn.disabled = true; status.textContent = 'Sending…';
   try {
-    await emailjs.sendForm('service_3wyzj2h', 'template_hs55b8', form, { publicKey: 'user_hEvFFvKV8WJkG9qTY' });
+    await emailjs.sendForm('service_a3v3hyc', 'template_hs5t8if', form, { publicKey: 'hEvFFvKV8WJkG9qTY' });
     status.textContent = 'Thanks! I’ll get back to you soon.';
     form.reset();
   } catch (err) {
