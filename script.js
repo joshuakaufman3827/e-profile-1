@@ -59,10 +59,10 @@ $$('[data-v]').forEach(b => b.addEventListener('click', () => {
 
 /* ask me anything */
 const answers = {
-  lead: 'I’ve managed cross-functional teams of 20+ specialists, led the move from paper records to Epic EMR, and cleared an 800+ ticket governance backlog in 30 days.',
+  lead: 'I managed a team of 20 quality and compliance specialists at Alameda Alliance, led a move from paper records to Epic EMR at UCSF, and cleared an 800+ ticket governance backlog at Amazon in 30 days.',
   security: 'Quality, privacy and security governance across regulated healthcare and Amazon: 1,000+ data-driven security reviews, and government audit preparation with zero critical findings.',
   code: 'Yes. React, Next.js and TypeScript up front, with Node, Express and Firebase behind. I’ve built live client sites and ship through pull requests.',
-  role: 'Engineering Manager in healthcare tech, government consulting or a high-growth startup. Technical Program Manager and Security Governance Manager roles fit too.'
+  role: 'Software engineering, technical program or security governance work, ideally in healthcare tech, where knowing both the code and the compliance side helps.'
 };
 let talking;
 $$('[data-q]').forEach(b => b.addEventListener('click', () => {

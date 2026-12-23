@@ -29,6 +29,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .hero__in{position:relative;width:100%;max-width:1180px;margin:auto;display:grid;grid-template-columns:1.1fr 1fr .9fr;align-items:center;gap:24px}
 .hero h1{font-size:clamp(34px,4.2vw,56px);line-height:1.05;letter-spacing:-.025em;font-weight:600}
 .hero__hi{display:block;font-size:.42em;color:var(--accent);margin-bottom:14px;letter-spacing:0;animation:rise .8s both}
+.hero__sub{display:block;font-size:.6em;line-height:1.2;color:var(--muted);margin-top:10px;letter-spacing:-.01em}
 .hero__btns,.panel__btns{display:flex;flex-wrap:wrap;gap:10px}
 .hero__btns{margin-top:28px}
 .hero__right{color:var(--muted);display:grid;gap:12px;font-size:15px}
@@ -144,7 +145,7 @@ svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-l
 .traits{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
 .traits li{background-image:radial-gradient(var(--line) 1.2px,transparent 1.2px);background-size:12px 12px;animation:drift 8s linear infinite}
 .journey li{border-bottom:1px solid var(--line)}
-.journey summary{display:grid;grid-template-columns:1.3fr 1.2fr 130px;gap:16px;padding:18px 4px;cursor:pointer;list-style:none;font-size:14px}
+.journey summary{display:grid;grid-template-columns:1.3fr 1.2fr 170px;gap:16px;padding:18px 4px;cursor:pointer;list-style:none;font-size:14px}
 .journey summary::-webkit-details-marker{display:none}
 .journey summary span{color:var(--muted)}.journey summary em{font-style:normal;color:var(--muted);text-align:right}
 .journey summary:hover b{color:var(--accent)}
