@@ -47,7 +47,6 @@ function press(btn) { $$('button', btn.parentElement).forEach(b => b.setAttribut
 const matches = (w, f) => f === 'all' || w.dataset.tags.split(' ').includes(f);
 $$('[data-f]').forEach(b => {
   const f = b.dataset.f;
-  b.append(` ${$$('.work').filter(w => matches(w, f)).length}`); /* count on the button, e.g. "React 3" */
   b.addEventListener('click', () => {
     press(b);
     $$('.work').forEach(w => {
